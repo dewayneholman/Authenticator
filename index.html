@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Authenticator</title>
+</head>
+<body>
+    <script>
+    function authenticate(userID, password) {
+    const message = document.createElement("div");
+    if (userID === "admin" && password === "secret") {
+            console.log("Welcome admin!");
+            message.textContent = "Welcome admin!";
+
+    } else {
+            console.log("BAD LOGIN CREDENTIALS");
+        message.textContent = "BAD LOGIN CREDENTIALS";
+    }
+    document.body.appendChild(message);
+    }
+    const userID = prompt("Enter your username:");
+    const password = prompt("Enter your password:");
+    authenticate(userID, password);
+    </script>
+</body>
+</html>
